@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>عيادة عرب الطبية - حجز المواعيد أونلاين</title>
+  <meta name="description" content="عيادة طبية متخصصة تقدم خدمات صحية عالية الجودة. احجز موعدك أونلاين بسهولة وسرعة. فريق طبي متخصص وخدمة ممتازة.">
+
+  <meta name="keywords" content="عيادة طبية, حجز موعد, طبيب, خدمات صحية, فحوصات, استشارة طبية, عيادة, صحة">
+  <meta name="author" content="عيادة عرب الطبية">
+  <meta name="theme-color" content="#0d6efd">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="عيادة عرب الطبية - حجز المواعيد أونلاين">
+  <meta property="og:description" content="احجز موعدك أونلاين في عيادتنا بسهولة وسرعة. فريق طبي متخصص وخدمة ممتازة.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏥</text></svg>">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link id="fontLink" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <a href="#home" class="logo">
+        <i class="fas fa-hospital-alt logo-icon"></i>
+        <span data-i18n="clinic_name">عيادة عرب</span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link" data-i18n="nav_home">الرئيسية</a></li>
+          <li><a href="#services" class="nav-link" data-i18n="nav_services">الخدمات</a></li>
+          <li><a href="#doctors" class="nav-link" data-i18n="nav_doctors">الأطباء</a></li>
+          <li><a href="#booking" class="nav-link" data-i18n="nav_booking">حجز موعد</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav_contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang-switch">
+        <select id="langSelect" aria-label="Language">
+          <option value="ar">AR</option>
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title" data-i18n="hero_title">
+          رعاية صحية متميزة لحياة أفضل
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="hero_subtitle">
+          نقدم في عيادة عرب خدمات طبية عالية الجودة باستخدام أحدث التقنيات الطبية.
+          فريقنا الطبي المتخصص جاهز لتقديم الرعاية الصحية المثالية لك ولعائلتك.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#booking" class="btn" data-i18n="hero_btn_book">احجز موعد الآن</a>
+          <a href="#services" class="btn btn-secondary" data-i18n="hero_btn_services">خدماتنا</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-illustration" aria-hidden="true">
+          <i class="fas fa-user-md"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title" data-i18n="services_title">خدماتنا الطبية</h2>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fas fa-stethoscope service-icon"></i>
+          <h3 class="service-title" data-i18n="s1_title">فحص طبي شامل</h3>
+          <p data-i18n="s1_desc">فحوصات طبية شاملة لتقييم الحالة الصحية العامة والكشف المبكر عن الأمراض.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-heartbeat service-icon"></i>
+          <h3 class="service-title" data-i18n="s2_title">أمراض القلب</h3>
+          <p data-i18n="s2_desc">تشخيص وعلاج أمراض القلب والشرايين مع متابعة منتظمة للحالة الصحية.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-brain service-icon"></i>
+          <h3 class="service-title" data-i18n="s3_title">طب الأعصاب</h3>
+          <p data-i18n="s3_desc">تشخيص وعلاج أمراض الجهاز العصبي بمختلف أنواعها وأعراضها.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-bone service-icon"></i>
+          <h3 class="service-title" data-i18n="s4_title">جراحة العظام</h3>
+          <p data-i18n="s4_desc">علاج إصابات وكسور العظام والمفاصل بمهارة عالية وتقنيات حديثة.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-eye service-icon"></i>
+          <h3 class="service-title" data-i18n="s5_title">فحص العيون</h3>
+          <p data-i18n="s5_desc">فحص النظر الشامل وعلاج أمراض العيون المختلفة باستخدام أحدث الأجهزة.</p>
+        </div>
+
+        <div class="service-card">
+          <i class="fas fa-tooth service-icon"></i>
+          <h3 class="service-title" data-i18n="s6_title">طب الأسنان</h3>
+          <p data-i18n="s6_desc">خدمات طب الأسنان الشاملة من تنظيف وعلاج وتقويم وزراعة الأسنان.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section class="booking" id="booking">
+    <div class="container booking-container">
+      <h2 class="section-title" data-i18n="booking_title">حجز موعد أونلاين</h2>
+
+      <p class="booking-desc" data-i18n="booking_desc">
+        يمكنك حجز موعد بسهولة وسرعة من خلال تعبئة النموذج التالي. سنقوم بالتواصل معك لتأكيد الموعد خلال 24 ساعة.
+      </p>
+
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name" class="form-label" data-i18n="lbl_name">الاسم الكامل</label>
+            <input type="text" id="name" class="form-control" required data-i18n-placeholder="ph_name" placeholder="أدخل اسمك الكامل">
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label" data-i18n="lbl_phone">رقم الهاتف</label>
+            <input type="tel" id="phone" class="form-control" required data-i18n-placeholder="ph_phone" placeholder="أدخل رقم هاتفك">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email" class="form-label" data-i18n="lbl_email">البريد الإلكتروني</label>
+            <input type="email" id="email" class="form-control" required data-i18n-placeholder="ph_email" placeholder="أدخل بريدك الإلكتروني">
+          </div>
+
+          <div class="form-group">
+            <label for="date" class="form-label" data-i18n="lbl_date">التاريخ المفضل</label>
+            <input type="date" id="date" class="form-control" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="doctor" class="form-label" data-i18n="lbl_doctor">اختر الطبيب</label>
+            <select id="doctor" class="form-control" required>
+              <option value="" data-i18n="doctor_choose">اختر الطبيب</option>
+              <option value="d1" data-i18n="doctor_1">د. أحمد محمد - أمراض القلب</option>
+              <option value="d2" data-i18n="doctor_2">د. سارة علي - طب الأعصاب</option>
+              <option value="d3" data-i18n="doctor_3">د. خالد حسن - جراحة العظام</option>
+              <option value="d4" data-i18n="doctor_4">د. لمياء كمال - طب العيون</option>
+              <option value="d5" data-i18n="doctor_5">د. عمر رضا - طب الأسنان</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="time" class="form-label" data-i18n="lbl_time">الوقت المفضل</label>
+            <select id="time" class="form-control" required>
+              <option value="" data-i18n="time_choose">اختر الوقت</option>
+              <option value="t1" data-i18n="time_1">9:00 ص - 10:00 ص</option>
+              <option value="t2" data-i18n="time_2">10:00 ص - 11:00 ص</option>
+              <option value="t3" data-i18n="time_3">11:00 ص - 12:00 م</option>
+              <option value="t4" data-i18n="time_4">1:00 م - 2:00 م</option>
+              <option value="t5" data-i18n="time_5">2:00 م - 3:00 م</option>
+              <option value="t6" data-i18n="time_6">4:00 م - 5:00 م</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message" class="form-label" data-i18n="lbl_notes">ملاحظات إضافية (اختياري)</label>
+          <textarea id="message" class="form-control" rows="4" data-i18n-placeholder="ph_notes" placeholder="أي معلومات إضافية تود إضافتها..."></textarea>
+        </div>
+
+        <div class="form-group" style="text-align:center; margin-top:30px;">
+          <button type="submit" class="btn" style="padding:15px 50px;" data-i18n="btn_submit">
+            تأكيد الحجز
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Doctors -->
+  <section class="doctors" id="doctors">
+    <div class="container">
+      <h2 class="section-title" data-i18n="doctors_title">فريقنا الطبي</h2>
+
+      <div class="doctors-grid">
+        <div class="doctor-card">
+          <div class="doctor-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+          <div class="doctor-info">
+            <h3 class="doctor-name" data-i18n="d1_name">د. أحمد محمد</h3>
+            <p class="doctor-specialty" data-i18n="d1_spec">أمراض القلب</p>
+            <p data-i18n="d1_desc">خبرة 15 سنة في تشخيص وعلاج أمراض القلب والشرايين. حاصل على شهادات متخصصة من جامعات أوروبية.</p>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+          <div class="doctor-info">
+            <h3 class="doctor-name" data-i18n="d2_name">د. سارة علي</h3>
+            <p class="doctor-specialty" data-i18n="d2_spec">طب الأعصاب</p>
+            <p data-i18n="d2_desc">تخصص دقيق في أمراض الجهاز العصبي. لها أبحاث منشورة في مجلات طبية عالمية مرموقة.</p>
+          </div>
+        </div>
+
+        <div class="doctor-card">
+          <div class="doctor-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+          <div class="doctor-info">
+            <h3 class="doctor-name" data-i18n="d3_name">د. خالد حسن</h3>
+            <p class="doctor-specialty" data-i18n="d3_spec">جراحة العظام</p>
+            <p data-i18n="d3_desc">خبير في جراحات العظام والمفاصل باستخدام أحدث التقنيات الجراحية والمنظار.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-i18n="contact_title">اتصل بنا</h2>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt contact-icon"></i>
+            <div>
+              <h3 data-i18n="contact_address_title">العنوان</h3>
+              <p data-i18n="contact_address_value">شارع العليا، الرياض، المملكة العربية السعودية</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fas fa-phone contact-icon"></i>
+            <div>
+              <h3 data-i18n="contact_phone_title">رقم الهاتف</h3>
+              <p data-i18n="contact_phone_value">+966 11 123 4567</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fas fa-envelope contact-icon"></i>
+            <div>
+              <h3 data-i18n="contact_email_title">البريد الإلكتروني</h3>
+              <p data-i18n="contact_email_value">info@alrifai-clinic.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fas fa-clock contact-icon"></i>
+            <div>
+              <h3 data-i18n="contact_hours_title">ساعات العمل</h3>
+              <p data-i18n="contact_hours_value1">السبت - الخميس: 8:00 ص - 10:00 م</p>
+              <p data-i18n="contact_hours_value2">الجمعة: 4:00 م - 10:00 م</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-box" aria-hidden="true">
+          <i class="fas fa-map-marked-alt"></i>
+          <div data-i18n="map_label">خريطة موقع العيادة</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h3 class="footer-title" data-i18n="footer_about_title">عن العيادة</h3>
+          <p data-i18n="footer_about_text" style="color: rgba(255,255,255,.85); font-weight:700;">
+            عيادة عرب تقدم خدمات طبية متكاملة بمستوى عال من الجودة والاحترافية. نلتزم بتقديم رعاية صحية شاملة لجميع المرضى باستخدام أحدث التقنيات الطبية.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title" data-i18n="footer_links_title">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link" data-i18n="footer_link_home">الرئيسية</a></li>
+            <li><a href="#services" class="footer-link" data-i18n="footer_link_services">الخدمات</a></li>
+            <li><a href="#doctors" class="footer-link" data-i18n="footer_link_doctors">الأطباء</a></li>
+            <li><a href="#booking" class="footer-link" data-i18n="footer_link_booking">حجز موعد</a></li>
+            <li><a href="#contact" class="footer-link" data-i18n="footer_link_contact">اتصل بنا</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title" data-i18n="footer_follow_title">تابعنا</h3>
+          <div class="social">
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright" data-i18n="copyright">
+        © 2023 عيادة عرب الطبية. جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Success Modal -->
+  <div class="modal" id="successModal">
+    <div class="modal-content">
+      <i class="fas fa-check-circle modal-icon"></i>
+      <h3 class="modal-title" data-i18n="modal_title">تم الحجز بنجاح!</h3>
+      <p data-i18n="modal_text">
+        شكراً لحجز موعد في عيادة عرب. سنقوم بالتواصل معك خلال 24 ساعة لتأكيد الموعد.
+      </p>
+
+      <p id="appointmentDetails"></p>
+
+      <button class="btn" id="closeModalBtn" data-i18n="modal_ok">موافق</button>
+    </div>
+  </div>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+</body>
+</html>
